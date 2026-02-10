@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Senhas</title>
+
+</head>
+<body>
+
+    <label>Senha:</label>
+    <input type="password" id="senha"><br><br>
+
+    <label>Confirmação de senha:</label>
+    <input type="password" id="confirmacao">
+    <button onclick="verificarSenhas()">Verificar senhas</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function verificarSenhas() {
+            const senha = document.getElementById("senha").value;
+            const confirmacao = document.getElementById("confirmacao").value;
+            const resultado = document.getElementById("resultado");
+            
+            if (senha === "" || confirmacao === "") {
+                resultado.textContent = "Preencha os dois campos";
+                return;
+            }
+
+            if (senha === confirmacao) {
+                resultado.textContent = "iguais";
+            } else {
+                resultado.textContent = "diferentes";
+            }
+        }
+    </script>
+
+</body>
+</html>

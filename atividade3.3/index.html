@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Palavras coloridas</title>
+</head>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+</style>
+<body>
+
+    <h1 id="texto">Infoweb</h1>
+
+    <script>
+        function gerarCor() {
+            const letras = '0123456789ABCDEF';
+            let cor = '#';
+            for (let i = 0; i < 6; i++) {
+                cor += letras[Math.floor(Math.random() * 16)];
+            }
+            return cor;
+        }
+
+        document.getElementById('texto').style.color = gerarCor();
+    </script>
+
+</body>
+</html>

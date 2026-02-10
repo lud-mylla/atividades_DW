@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title> </title>
+    <style>
+        button{
+            color: rgb(252, 155, 187);
+        }
+
+        #num {
+            font-size: 40px;
+            margin: 0 15px;
+            color: rgb(243, 143, 182);
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="mudar(-1)">-</button>
+    <span id="num">0</span>
+    <button onclick="mudar(1)">+</button>
+
+    <script>
+        function mudar(valor) {
+            const span = document.getElementById('num');
+            let atual = parseInt(span.innerText);
+            
+            if (valor === -1 && atual <= 0) {
+                return;
+            }
+
+            span.innerText = atual + valor;
+        }
+    </script>
+
+</body>
+</html>
