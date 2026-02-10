@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tamanhos de Texto</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+
+    <input type="text" id="texto" placeholder="Digite um texto">
+    <br><br>
+    <button onclick="mostrarTexto()">Exibir</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function mostrarTexto() {
+            const texto = document.getElementById("texto").value;
+            const resultado = document.getElementById("resultado");
+
+            resultado.innerHTML = "";
+
+            const tamanhos = ["1rem", "2rem", "3rem", "4rem", "5rem"];
+
+            tamanhos.forEach(tamanho => {
+                const p = document.createElement("p");
+                p.style.fontSize = tamanho;
+                p.textContent = texto;
+                resultado.appendChild(p);
+            });
+        }
+    </script>
+
+</body>
+</html>
